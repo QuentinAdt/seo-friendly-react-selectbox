@@ -1,0 +1,43 @@
+.page-container {
+  min-height: 100vh;
+  padding: 40px 20px;
+  background-color: var(--theme-color-tertiary);
+  color: var(--theme-text-primary);
+  font-family: var(--theme-font-family-main);
+}
+
+.page-container h1 {
+  margin-top: 0;
+  margin-bottom: 20px;
+  font-size: 24px;
+  font-weight: 600;
+}
+
+.page-container p {
+  margin-bottom: 30px;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.selectbox-wrapper {
+  margin-bottom: 40px;
+}
+
+.content {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.content h2 {
+  margin-top: 0;
+  margin-bottom: 16px;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.content p {
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--theme-color-quaternary);
+}
+

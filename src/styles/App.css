@@ -1,0 +1,19 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  -webkit-text-size-adjust: 100%;
+  -webkit-font-smoothing: antialiased;
+  color: var(--theme-text-primary);
+  font-family: var(--theme-font-family-main);
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+#root {
+  min-height: 100vh;
+}
+

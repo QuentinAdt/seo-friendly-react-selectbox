@@ -1,0 +1,206 @@
+:root {
+  --theme-text-primary: #fff;
+  --theme-color-primary: #fff;
+  --theme-color-secondary: #f7f8f9;
+  --theme-color-tertiary: #000;
+  --theme-color-quaternary: #afb0b6;
+  --theme-color-quinary: #5f2f9d;
+  --theme-font-family-main: "RTL United Text", Arial, sans-serif;
+}
+
+/* Fallback CSS for progressive enhancement */
+/* Liste statique visible par défaut */
+#static-nav-ul {
+  display: block;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+#static-nav-ul li {
+  margin: 0;
+  padding: 0;
+}
+
+#static-nav-ul a {
+  display: block;
+  padding: 8px 12px;
+  color: var(--theme-text-primary);
+  text-decoration: none;
+  font-family: var(--theme-font-family-main);
+  font-size: 12px;
+}
+
+#static-nav-ul a:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+/* Quand JS est activé - cache la liste statique */
+.js-enabled #static-nav-ul {
+  display: none;
+}
+
+.selectbox-container {
+  position: relative;
+  width: 114px;
+}
+
+.RN_nkDrPzfCWPYA3 {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  width: 100%;
+  padding: 8px 12px;
+  background-color: var(--theme-color-tertiary);
+  border: 1px solid var(--theme-color-quaternary);
+  border-radius: 8px;
+  cursor: pointer;
+  color: var(--theme-text-primary);
+  font-family: var(--theme-font-family-main);
+  font-size: 12px;
+  line-height: 1.5;
+  transition: background-color 0.2s ease;
+}
+
+.RN_nkDrPzfCWPYA3:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+.RN_nkDrPzfCWPYA3:focus {
+  outline: 4px solid var(--theme-color-primary);
+  outline-offset: 3px;
+}
+
+.RN_nkDrPzfCWPYA3[aria-expanded="true"] {
+  background-color: rgba(255, 255, 255, 0.3);
+}
+
+._StbYcJ5SBjzfcRG {
+  margin: 0;
+  padding: 0;
+  color: var(--theme-text-primary);
+  font-family: var(--theme-font-family-main);
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.RrJD2LVCk2x2R_bl {
+  flex-shrink: 0;
+  transition: transform 0.2s ease;
+  color: var(--theme-text-primary);
+}
+
+.RrJD2LVCk2x2R_bl.rotated {
+  transform: rotate(180deg);
+}
+
+/* SEO-friendly: Links are always in DOM, accessible to crawlers */
+/* Headless UI Menu.Items styling */
+.dropdown-nav {
+  position: absolute;
+  top: calc(100% + 4px);
+  left: 0;
+  width: 100%;
+  background-color: rgba(0, 0, 0, 0.9);
+  backdrop-filter: blur(12px);
+  border-radius: 8px;
+  padding: 8px;
+  max-height: 160px;
+  overflow-y: auto;
+  z-index: 1000;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+  outline: none;
+}
+
+.dropdown-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.dropdown-list li {
+  margin: 0;
+  padding: 0;
+}
+
+.dropdown-list a,
+.dropdown-link {
+  display: block;
+  padding: 8px 12px;
+  color: var(--theme-text-primary);
+  text-decoration: none;
+  border-radius: 8px;
+  font-family: var(--theme-font-family-main);
+  font-size: 12px;
+  line-height: 1.5;
+  transition: background-color 0.2s ease;
+  cursor: pointer;
+}
+
+.dropdown-list a:hover,
+.dropdown-link.hover {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+.dropdown-list a:focus,
+.dropdown-link:focus {
+  outline: 2px solid var(--theme-color-primary);
+  outline-offset: 2px;
+}
+
+.dropdown-list a.active,
+.dropdown-link.active {
+  background-color: rgba(255, 255, 255, 0.3);
+}
+
+/* Headless UI Transition classes */
+.headless-transition-enter {
+  transition: opacity 0.2s ease-out, transform 0.2s ease-out;
+}
+
+.headless-transition-enter-from {
+  opacity: 0;
+  transform: translateY(-10px);
+}
+
+.headless-transition-enter-to {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.headless-transition-leave {
+  transition: opacity 0.15s ease-in, transform 0.15s ease-in;
+}
+
+.headless-transition-leave-from {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.headless-transition-leave-to {
+  opacity: 0;
+  transform: translateY(-10px);
+}
+
+/* Scrollbar styling */
+.dropdown-nav::-webkit-scrollbar {
+  width: 7px;
+}
+
+.dropdown-nav::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.dropdown-nav::-webkit-scrollbar-thumb {
+  background-color: hsla(0, 0%, 100%, 0.44);
+  border-radius: 4px;
+}
+
+.dropdown-nav::-webkit-scrollbar-thumb:hover {
+  background-color: hsla(0, 0%, 100%, 0.55);
+}
+
