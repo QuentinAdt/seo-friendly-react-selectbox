@@ -19,6 +19,16 @@
   line-height: 1.6;
 }
 
+/* Réduction de la hauteur pour le paragraphe dans le selectbox */
+.page-container .selectbox-wrapper p,
+.page-container .RN_nkDrPzfCWPYA3 p {
+  margin: 0;
+  padding: 0;
+  margin-bottom: 0;
+  line-height: 2.00;
+  font-size: 15.00px;
+}
+
 .selectbox-wrapper {
   margin-bottom: 40px;
 }

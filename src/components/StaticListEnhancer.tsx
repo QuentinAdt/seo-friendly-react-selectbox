@@ -58,8 +58,8 @@ export const StaticListEnhancer = () => {
                 xmlns="http://www.w3.org/2000/svg"
                 fill="none"
                 viewBox="0 0 24 24"
-                width="16"
-                height="16"
+                width="15.00"
+                height="15.00"
                 focusable="false"
                 className={`RrJD2LVCk2x2R_bl kXqj_fhxrunjxGWv ${open ? 'rotated' : ''}`}
                 aria-hidden="true"
@@ -79,20 +79,42 @@ export const StaticListEnhancer = () => {
             >
               <Menu.Items className="dropdown-nav">
                 <ul className="dropdown-list">
-                  {options.map((option) => (
-                    <Menu.Item key={option.path}>
-                      {({ active }) => (
-                        <li>
-                          <Link
-                            to={option.path}
-                            className={`dropdown-link ${location.pathname === option.path ? 'active' : ''} ${active ? 'hover' : ''}`}
-                          >
-                            {option.label}
-                          </Link>
-                        </li>
-                      )}
-                    </Menu.Item>
-                  ))}
+                  {options.map((option) => {
+                    const isActive = location.pathname === option.path;
+                    return (
+                      <Menu.Item key={option.path}>
+                        {({ active }) => (
+                          <li>
+                            <Link
+                              to={option.path}
+                              className={`dropdown-link ${isActive ? 'active' : ''} ${active ? 'hover' : ''}`}
+                            >
+                              <span className="dropdown-link-text">{option.label}</span>
+                              {isActive && (
+                                <span className="dropdown-checkmark-wrapper">
+                                  <svg
+                                    className="dropdown-checkmark"
+                                    xmlns="http://www.w3.org/2000/svg"
+                                    viewBox="0 0 20 20"
+                                    fill="currentColor"
+                                    width="14"
+                                    height="14"
+                                    aria-hidden="true"
+                                  >
+                                    <path
+                                      fillRule="evenodd"
+                                      d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"
+                                      clipRule="evenodd"
+                                    />
+                                  </svg>
+                                </span>
+                              )}
+                            </Link>
+                          </li>
+                        )}
+                      </Menu.Item>
+                    );
+                  })}
                 </ul>
               </Menu.Items>
             </Transition>
